@@ -1,0 +1,558 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Next Step Tech provides affordable technology support, PC troubleshooting, networking and website development.">
+
+  <title>Next Step Tech | Technology Made Simple</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      scroll-behavior: smooth;
+
+    }
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      background: #0b1120;
+
+      color: #f1f5f9;
+
+      line-height: 1.6;
+
+    }
+
+    header {
+
+      background: #111c30;
+
+      padding: 20px 7%;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 10;
+
+      border-bottom: 1px solid #24334d;
+
+    }
+
+    .logo {
+
+      font-size: 21px;
+
+      font-weight: 800;
+
+      color: #60a5fa;
+
+    }
+
+    nav a {
+
+      color: #cbd5e1;
+
+      text-decoration: none;
+
+      margin-left: 20px;
+
+      font-size: 14px;
+
+    }
+
+    nav a:hover {
+
+      color: #60a5fa;
+
+    }
+
+    .hero {
+
+      padding: 110px 8%;
+
+      text-align: center;
+
+      background: linear-gradient(145deg, #101e36, #0b1120);
+
+    }
+
+    .tag {
+
+      color: #60a5fa;
+
+      text-transform: uppercase;
+
+      letter-spacing: 3px;
+
+      font-size: 12px;
+
+      font-weight: bold;
+
+    }
+
+    h1 {
+
+      font-size: clamp(38px, 7vw, 66px);
+
+      line-height: 1.1;
+
+      margin: 22px 0;
+
+    }
+
+    h1 span {
+
+      color: #60a5fa;
+
+    }
+
+    .hero p {
+
+      max-width: 600px;
+
+      margin: 0 auto 30px;
+
+      color: #b7c5d8;
+
+      font-size: 17px;
+
+    }
+
+    .button {
+
+      display: inline-block;
+
+      background: #2563eb;
+
+      color: white;
+
+      padding: 14px 25px;
+
+      border-radius: 7px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+      transition: 0.2s;
+
+    }
+
+    .button:hover {
+
+      background: #3b82f6;
+
+      transform: translateY(-2px);
+
+    }
+
+    section {
+
+      padding: 75px 8%;
+
+    }
+
+    .section-title {
+
+      text-align: center;
+
+      margin-bottom: 40px;
+
+    }
+
+    .section-title h2 {
+
+      font-size: 34px;
+
+      margin-bottom: 10px;
+
+    }
+
+    .section-title p {
+
+      color: #94a3b8;
+
+    }
+
+    .services {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .service-card {
+
+      background: #142138;
+
+      padding: 27px;
+
+      border: 1px solid #263957;
+
+      border-radius: 12px;
+
+      transition: 0.2s;
+
+    }
+
+    .service-card:hover {
+
+      border-color: #60a5fa;
+
+      transform: translateY(-4px);
+
+    }
+
+    .service-card .icon {
+
+      font-size: 30px;
+
+      margin-bottom: 12px;
+
+    }
+
+    .service-card h3 {
+
+      margin-bottom: 10px;
+
+      color: #e2e8f0;
+
+    }
+
+    .service-card p {
+
+      color: #9eacc1;
+
+      font-size: 14px;
+
+    }
+
+    .about {
+
+      background: #111c30;
+
+      text-align: center;
+
+    }
+
+    .about-content {
+
+      max-width: 720px;
+
+      margin: auto;
+
+    }
+
+    .about-content p {
+
+      color: #b7c5d8;
+
+      margin-top: 15px;
+
+    }
+
+    .contact {
+
+      text-align: center;
+
+    }
+
+    .contact p {
+
+      color: #aab8cc;
+
+      margin: 15px auto 25px;
+
+      max-width: 550px;
+
+    }
+
+    footer {
+
+      background: #070c16;
+
+      border-top: 1px solid #24334d;
+
+      text-align: center;
+
+      padding: 25px;
+
+      color: #8190a6;
+
+      font-size: 13px;
+
+    }
+
+    @media (max-width: 600px) {
+
+      header {
+
+        padding: 16px 5%;
+
+        flex-wrap: wrap;
+
+        gap: 12px;
+
+      }
+
+      nav {
+
+        width: 100%;
+
+        display: flex;
+
+        justify-content: space-between;
+
+      }
+
+      nav a {
+
+        margin: 0;
+
+        font-size: 12px;
+
+      }
+
+      .hero {
+
+        padding: 85px 6%;
+
+      }
+
+      section {
+
+        padding: 60px 6%;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">NEXT STEP TECH.</div>
+
+  <nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#services">Services</a>
+
+    <a href="#about">About</a>
+
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+
+    <div class="tag">Technology made simple</div>
+
+    <h1>Your technology.<br>
+
+      <span>Your next step.</span>
+
+    </h1>
+
+    <p>
+
+      Reliable, affordable technology support for individuals
+
+      and small businesses. We make technology easier.
+
+    </p>
+
+    <a href="#contact" class="button">Get Tech Support</a>
+
+  </section>
+
+  <section id="services">
+
+    <div class="section-title">
+
+      <h2>What We Do</h2>
+
+      <p>Practical technology solutions without the confusion.</p>
+
+    </div>
+
+    <div class="services">
+
+      <div class="service-card">
+
+        <div class="icon">💻</div>
+
+        <h3>PC Support</h3>
+
+        <p>Windows troubleshooting, computer maintenance,
+
+        hardware upgrades and PC building assistance.</p>
+
+      </div>
+
+      <div class="service-card">
+
+        <div class="icon">🖨️</div>
+
+        <h3>Printer Setup</h3>
+
+        <p>Printer installation, wireless connections
+
+        and troubleshooting printing issues.</p>
+
+      </div>
+
+      <div class="service-card">
+
+        <div class="icon">📡</div>
+
+        <h3>Wi-Fi & Networking</h3>
+
+        <p>Home network troubleshooting, connectivity
+
+        assistance and wireless device setup.</p>
+
+      </div>
+
+      <div class="service-card">
+
+        <div class="icon">📱</div>
+
+        <h3>Mobile Support</h3>
+
+        <p>iPhone and Android setup, troubleshooting
+
+        and everyday device assistance.</p>
+
+      </div>
+
+      <div class="service-card">
+
+        <div class="icon">🖥️</div>
+
+        <h3>PC Building</h3>
+
+        <p>Hardware installation, upgrades and
+
+        assistance building your next PC.</p>
+
+      </div>
+
+      <div class="service-card">
+
+        <div class="icon">🌐</div>
+
+        <h3>Web Development</h3>
+
+        <p>Modern websites and web solutions
+
+        built for individuals and small businesses.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="about" id="about">
+
+    <div class="about-content">
+
+      <div class="tag">Who We Are</div>
+
+      <h2>Technology shouldn't be complicated.</h2>
+
+      <p>
+
+        Next Step Tech was created with one goal:
+
+        making technology accessible, understandable
+
+        and easier to use.
+
+      </p>
+
+      <p>
+
+        From everyday technical problems to website
+
+        development, we're here to help individuals
+
+        and small businesses move forward with confidence.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="contact" id="contact">
+
+    <div class="tag">Let's Get Started</div>
+
+    <h2>Ready for your next step?</h2>
+
+    <p>
+
+      Have a technical problem or need help with a project?
+
+      Reach out and tell us what you need.
+
+    </p>
+
+    <a class="button"
+
+       href="mailto:YOUR_EMAIL_HERE?subject=Next%20Step%20Tech%20Service%20Request">
+
+       Contact Next Step Tech
+
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <p>© 2026 Next Step Tech. All rights reserved.</p>
+
+  <p>Technology made simple. Support you can trust.</p>
+</footer> 
+</body>
+</html>
